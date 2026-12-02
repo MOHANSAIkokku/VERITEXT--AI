@@ -1,0 +1,3 @@
+{
+    "liveServer.settings.ignoreFiles": ["**/data/**", "**/*.db", "**/*.db-journal", "backend/**", "ml/**", "models/**"]
+}

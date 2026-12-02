@@ -1,0 +1,35 @@
+{
+  "name": "VeriText-AI",
+  "title": "VeriText AI – Intelligent AI-Generated Text Detection and Analysis System",
+  "version": "1.0.0",
+  "description": "Full-stack web app that estimates whether text is human-written or AI-generated using NLP and a Hugging Face RoBERTa classifier.",
+  "frontend": {
+    "stack": ["HTML5", "CSS3", "JavaScript (vanilla, no build step)"],
+    "path": "frontend",
+    "dev_url": "http://localhost:5173"
+  },
+  "backend": {
+    "stack": ["Python", "FastAPI", "Pydantic", "Uvicorn", "SQLite", "ReportLab"],
+    "path": "backend",
+    "url": "http://127.0.0.1:8000",
+    "docs": "http://127.0.0.1:8000/docs"
+  },
+  "ml": {
+    "transformer_model": "Hello-SimpleAI/chatgpt-detector-roberta",
+    "baseline": "TF-IDF + Logistic Regression (scikit-learn)",
+    "dataset": "HC3 (Human-ChatGPT Comparison Corpus)",
+    "scripts": ["ml/prepare_hc3.py", "ml/train_tfidf.py", "ml/evaluate.py"]
+  },
+  "nlp": ["spaCy", "PyMuPDF", "python-docx"],
+  "endpoints": [
+    "GET /api/health",
+    "POST /api/analyze/text",
+    "POST /api/analyze/file",
+    "POST /api/analyze/sentence",
+    "POST /api/report",
+    "GET /api/history",
+    "GET /api/history/{id}/report",
+    "DELETE /api/history/{id}",
+    "DELETE /api/history"
+  ]
+}
