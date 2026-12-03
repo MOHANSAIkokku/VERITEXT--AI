@@ -88,4 +88,4 @@ The main objective of VeriText AI is to provide an accessible system for analyzi
 
 **Domain:** Natural Language Processing & Deep Learning
 
-**Project:** VeriText AI – Intelligent NLP and Deep Learning System for AI-Generated Content Detection and Analysis
+**Project:** VeriText AI – Intelligent NLP and Deep Learning System for AI-Generated Content Detection and analysis 
